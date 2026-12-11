@@ -1,4 +1,4 @@
-[gd_resource type="ShaderMaterial" load_steps=7 format=3 uid="uid://imhpc6nmwktm"]
+[gd_resource type="ShaderMaterial" format=3 uid="uid://imhpc6nmwktm"]
 
 [ext_resource type="Shader" uid="uid://xl06ox4uk3yv" path="res://addons/Mournguard-Shaders/Water/water_shader.tres" id="1_u3tpa"]
 [ext_resource type="Texture2D" uid="uid://be1mosl4a7c1l" path="res://addons/Mournguard-Shaders/Water/Assets/Foam_001_Albedo.png" id="2_w0urf"]

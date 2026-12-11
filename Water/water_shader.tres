@@ -1,4 +1,4 @@
-[gd_resource type="VisualShader" load_steps=73 format=3 uid="uid://xl06ox4uk3yv"]
+[gd_resource type="VisualShader" format=3 uid="uid://xl06ox4uk3yv"]
 
 [sub_resource type="VisualShaderNodeFloatConstant" id="VisualShaderNodeFloatConstant_qrj5e"]
 constant = 1.0
@@ -34,7 +34,7 @@ attached_nodes = PackedInt32Array(82, 122, 81, 120, 110, 121, 111, 141, 142)
 
 [sub_resource type="VisualShaderNodeFrame" id="VisualShaderNodeFrame_dc7q3"]
 linked_parent_graph_frame = 33
-size = Vector2(624, 538)
+size = Vector2(656, 532)
 title = "Color"
 attached_nodes = PackedInt32Array(54, 52, 53)
 
@@ -730,7 +730,7 @@ nodes/fragment/33/position = Vector2(1680, -2240)
 nodes/fragment/42/node = SubResource("VisualShaderNodeFloatParameter_flajv")
 nodes/fragment/42/position = Vector2(120, -2460)
 nodes/fragment/43/node = SubResource("VisualShaderNodeExpression_l122e")
-nodes/fragment/43/position = Vector2(420, -2360)
+nodes/fragment/43/position = Vector2(460, -2260)
 nodes/fragment/43/size = Vector2(720, 340)
 nodes/fragment/43/input_ports = "0,0,power;1,0,offset;"
 nodes/fragment/43/output_ports = "0,0,depth;"
@@ -741,7 +741,7 @@ depth = d * power + offset;"
 nodes/fragment/44/node = SubResource("VisualShaderNodeFloatFunc_lxyh5")
 nodes/fragment/44/position = Vector2(1180, -2400)
 nodes/fragment/45/node = SubResource("VisualShaderNodeGlobalExpression_nmsma")
-nodes/fragment/45/position = Vector2(420, -2480)
+nodes/fragment/45/position = Vector2(460, -2420)
 nodes/fragment/45/size = Vector2(720, 100)
 nodes/fragment/45/input_ports = ""
 nodes/fragment/45/output_ports = ""

@@ -60,7 +60,7 @@ float noise_blend = mix(1.0, noise, {noise_amount});
 float edge = smoothstep(0.0, noise_blend, edge_circle);
 {output_edge} = smoothstep(0.5 + (1.0 - {edge_sharpness}) / 2.0, {edge_sharpness} / 2.0, edge);
 
-{output_alpha} = smoothstep(0.0, noise_blend, alpha_circle);
+{output_alpha} = smoothstep(0.0, noise_blend, alpha_circle) + 0.3;
 	".format({"radius": input_vars[0], "edge_thickness": input_vars[1], "edge_sharpness": input_vars[2], "noise_amount": input_vars[3], "noise_intensity": input_vars[4], "time_modulation": input_vars[5], "output_edge": output_vars[0], "output_alpha": output_vars[1]})
 
 func _get_description() -> String:
